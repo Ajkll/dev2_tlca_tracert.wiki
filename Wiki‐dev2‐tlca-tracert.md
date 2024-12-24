@@ -16,9 +16,33 @@ Pour l'aide à la réalisation de ce programme j'ai utiliser codéium (copilot l
 
 j'ai également demander a chatgpt comment détecter mon os facilement et j'ai donc adapter les commandes selon l'os!
 
+### NOTE SUR LA TENTATIVE N°2:
+
+j'ai également dans cette 2eme tentative ajouter une expression régulière , celle ci n'est pas a mon origine mais est obtenue par chatgpt : 
+```
+    ip_pattern = r'\b(?:\d{1,3}\.){3}\d{1,3}\b' 
+
+```
+voici celle que j'avais écrite : `r'\d+\.\d+\.\d+\.\d+'` je savais que celle ci n'était pas optimale car une ip 199.888.777.1 serais passer j'ai donc demander a chatgpt de m'en donner une meilleur ce qu'il ma retourner permet en effet de limiter avec des frontière \b les ip et il y fait des modèle qu'il applique au différent partie de l'expression , il va par exemple vérifier pour chaque expression entre les point; les frontières de mots (\b) pour s'assurer que l'adresse IP est un mot isolé, et limite chaque segment de l'IP à 1 à 3 chiffres (\d{1,3}).
+
+note : `r'\b((25[0-5]|2[0-4][0-9]|1?[0-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1?[0-9]?[0-9])\b'
+`
+
+il m'avait également proposé ceci pour vérifier que les segment de l'ip soit comprise entre 0 et 255 mais vue que on analyse concrètement les résultats de la commande tracert j'ai trouvé cela excessive .
+ 
 
 # Lien vers la ressource vidéo 
-Non commenter : 
+
+### NOTE SUR LA TENTATIVE N°2:
+
+J'ai échouer à présenter une première version de ce code qui répondais aux consignes ; j'ai donc modifier le code pour lui ajouter / répondre à la remarque qu'il ma été fournit a savoir : "Ton output n'est pas correct, il est demandé d'afficher la liste des IPs, pas l'output de traceroute."
+Ceci est donc le fonctionnent viser dans la tentative n°2, j'ai ajuster le code pour le rendre plus ergonomique , ajouter quelques detection d'erreurs supplémentaire et surtout trier les résultat du traceret pour n'afficher que la liste des ip obtenues )
+  
+
+Non commenter tentative n°1 (version du Publié le mer. 18 déc. 2024): 
+
 - https://youtu.be/MgQHPB5txV4
-Commenter:
-- 
+
+Commenter tentative n° 2:
+
+-  
