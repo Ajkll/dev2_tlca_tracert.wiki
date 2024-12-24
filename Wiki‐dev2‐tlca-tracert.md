@@ -23,7 +23,7 @@ j'ai également dans cette 2eme tentative ajouter une expression régulière , c
     ip_pattern = r'\b(?:\d{1,3}\.){3}\d{1,3}\b' 
 
 ```
-voici celle que j'avais écrite : `r'\d+\.\d+\.\d+\.\d+'` je savais que celle ci n'était pas optimale car 0199.888.772227.1 serais passer pour une ip valide, j'ai donc demander a chatgpt de m'en donner une meilleur ce qu'il ma retourner permet en effet de limiter avec des frontière \b les ip et il y fait des modèle qu'il applique au différent partie de l'expression , il va par exemple vérifier pour chaque expression entre les point; les frontières de mots (\b) pour s'assurer que l'adresse IP est un mot isolé, et limite chaque segment de l'IP à 1 à 3 chiffres (\d{1,3}).
+voici celle que j'avais écrite : `r'\d+\.\d+\.\d+\.\d+'` je savais que celle ci n'était pas optimale car 0199.888.772227.1 serais passer pour une ip valide, j'ai donc demander a chatgpt de m'en donner une meilleur ce qu'il ma retourner permet en effet de limiter avec des frontière \b les ip et il y fait un modèle qu'il applique aux différent partie de l'expression , il va par exemple vérifier pour chaque expression entre les point; les frontières de mots (\b) pour s'assurer que l'adresse IP est un mot isolé, et limite chaque segment de l'IP à 1 à 3 chiffres (\d{1,3}).
 
 note : `r'\b((25[0-5]|2[0-4][0-9]|1?[0-9]?[0-9])\.){3}(25[0-5]|2[0-4][0-9]|1?[0-9]?[0-9])\b'
 `
