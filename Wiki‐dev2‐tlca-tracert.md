@@ -48,6 +48,6 @@ Commenter tentative n° 2:
 - https://www.youtube.com/watch?v=hqyekTJabks
 
 
-Note: dans la vidéo pour ne pas que la vidéo soit trop long je n'ai pas été dans le détaille du code et de la gestion d'erreurs dans celui-ci , le code se trouve ici pour : [code-github](https://github.com/Ajkll/dev2_tlca_tracert/blob/main/tracert.py)
+Note: dans la vidéo pour ne pas que la vidéo soit trop long je n'ai pas été dans le détaille du code et de la gestion d'erreurs dans celui-ci , le code se trouve ici pour de plus ample analyse: [code-github](https://github.com/Ajkll/dev2_tlca_tracert/blob/main/tracert.py)
 
 
