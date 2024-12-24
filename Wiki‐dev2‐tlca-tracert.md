@@ -50,4 +50,8 @@ Commenter tentative n° 2:
 
 Note: dans la vidéo pour ne pas que la vidéo soit trop long je n'ai pas été dans le détaille du code et de la gestion d'erreurs dans celui-ci , le code se trouve ici pour de plus ample analyse: [code-github](https://github.com/Ajkll/dev2_tlca_tracert/blob/main/tracert.py)
 
+j'ai tester les erreur avec des exception pour notamment détecter si le subprocess crer une erreur ou si l'os utiliser n'est pas bon , je léve une erreur personnaliser , j'ai fait du code préventive pour avoir un message en console si la commande tracert a échouer (la fonction tracert), ect ..
+
+Pour les options je n'ai pas présenter tout les cas de figure et j'ai oublier de présenter l'option -t qui attends simplement l'ip ou l'url viser .
+
 
