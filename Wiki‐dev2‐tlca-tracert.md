@@ -45,4 +45,9 @@ Non commenter tentative n°1 (version du Publié le mer. 18 déc. 2024):
 
 Commenter tentative n° 2:
 
--  
+- https://www.youtube.com/watch?v=hqyekTJabks
+
+
+Note: dans la vidéo pour ne pas que la vidéo soit trop long je n'ai pas été dans le détaille du code et de la gestion d'erreurs dans celui-ci , le code se trouve ici pour : [code-github](https://github.com/Ajkll/dev2_tlca_tracert/blob/main/tracert.py)
+
+
